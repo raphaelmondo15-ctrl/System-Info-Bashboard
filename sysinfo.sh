@@ -3,17 +3,16 @@
 Host_name=$(hostname)
 Current_username=$(whoami)
 Date=$(date)
-up_time=$(uptime -p)
+# up_time=$(uptime -p)
 
 
 echo "============================="
 echo "   SYSTEM Identity  "
 echo "============================="
 echo ""
-
-echo "Computer Name: $(hostname)"
-echo "Current Username: $(whoami)"
-echo "Date: $(date)"
+echo "Computer Name: $Host_name"
+echo "Current Username: $Current_username"
+echo "Date: $Date"
 
 echo ""
 echo "=============================="
